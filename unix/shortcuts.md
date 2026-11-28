@@ -93,7 +93,8 @@ Actions=new-window;new-private-window;profile-manager-window;
 ```
 
 ```shell
-sudo ln -s /opt/Antigravity-x64 /opt/antigravity
+wget -O https://developers.google.com/static/focus/images/antigravity-icon_1920.png /opt/antigravity/antigravity.png
+sudo gedit /usr/share/applications/antigravity.desktop
 
 [Desktop Entry]
 Type=Application
@@ -109,3 +110,4 @@ StartupNotify=true
 ```shell
 sudo update-desktop-database
 ```
+ 

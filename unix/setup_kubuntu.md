@@ -128,13 +128,24 @@ sudo chown vahid:vahid /opt/solr-9.9.0 -R
 ```
 # install pycharm
 ```
-tar -xvzf pycharm-2025.2.4.tar.gz
-sudo mv pycharm-2025.2.4 /opt/
-sudo ln -s /opt/pycharm-2025.2.4 /opt/pycharm
+tar -xvzf pycharm-2026.3.0.2.tar.gz
+sudo mv pycharm-2026.3.0.2 /opt/
+sudo ln -s /opt/pycharm-2026.3.0.2 /opt/pycharm
 sudo chmod 755 /opt/pycharm/ -R
 sudo chown vahid:vahid /opt/pycharm/ -R
 /opt/pycharm/bin/pycharm
 ```
+
+# install antigravity
+```
+tar -xvf Antigravity.tar.gz
+sudo mv Antigravity-x64 /opt/
+sudo ln -s /opt/Antigravity-x64 /opt/antigravity
+sudo chmod 755 /opt/antigravity/ -R
+sudo chown vahid:vahid /opt/antigravity/ -R
+/opt/antigravity/antigravity
+```
+
 
 # miniconda
 ```
