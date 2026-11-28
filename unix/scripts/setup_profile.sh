@@ -47,6 +47,9 @@ export PATH=$HOME/.pub-cache/bin:$PATH
 export SOLR_HOME=/opt/solr
 export PATH=$SOLR_HOME/bin:$PATH
 
+export GO_HOME=/opt/go
+export PATH=$GO_HOME/bin:$PATH
+
 export PATH=/usr/local/cuda/bin:$PATH
 export LD_LIBRARY_PATH=/usr/local/cuda/lib64:$LD_LIBRARY_PATH
 export CUDA_HOME=/usr/local/cuda

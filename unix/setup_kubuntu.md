@@ -1,12 +1,21 @@
+# setup profile
+```
+ln -s ~/git/skills/unix/scripts ~/scripts
+mkdir -p /home/vahid/.config/pip/
+touch /home/vahid/.config/pip/pip.conf
+cd scripts
+./setup_profile.sh
+```
+
 # install basic packages
 ```
-sudo apt update -y 
-sudo apt install gedit –y 
-sudo apt install git -y 
+sudo apt update
+sudo apt install gedit
+sudo apt install git
 ```
 # install jdk
 ```
-sudo apt install openjdk-21-jdk -y
+sudo apt install openjdk-21-jdk
 ```
 # create ssh key
 ```
@@ -59,7 +68,8 @@ sudo mv flutter /opt/
 sudo chmod 755 /opt/flutter -R
 sudo chown vahid:vahid /opt/flutter -R
 
-flutter doctor --android-licenses
+#flutter doctor --android-licenses
+yes | ~/Android/Sdk/cmdline-tools/latest/bin/android sdk --accept-licenses
 flutter doctor
 
 cd $(dirname $(dirname $(which flutter)))
@@ -126,20 +136,20 @@ sudo chown vahid:vahid /opt/pycharm/ -R
 /opt/pycharm/bin/pycharm
 ```
 
-# setup profile
-```
-ln -s ~/git/skills/unix/scripts ~/scripts
-mkdir -p /home/vahid/.config/pip/
-touch /home/vahid/.config/pip/pip.conf
-cd scripts
-./setup_profile.sh
-```
-
 # miniconda
 ```
 ./Miniconda3-latest-Linux-x86_64.sh
 conda
 conda tos accept
+```
+
+# go language
+```
+tar -xvf go1.27.4.linux-amd64.tar.gz
+sudo mv go /opt/
+sudo chmod 755 /opt/go -R
+sudo chown vahid:vahid /opt/go -R
+
 ```
 
 ## create systemd / systemctl service for pypi

@@ -57,6 +57,7 @@ WantedBy=multi-user.target
 
 
 sudo systemctl daemon-reload
+sudo apt install selinux-utils
 setenforce 0
 
 open port 8983 in firewalld
